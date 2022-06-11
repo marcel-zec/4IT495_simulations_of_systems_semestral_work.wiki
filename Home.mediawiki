@@ -34,4 +34,8 @@ V simulácií je ešte použítá pohlavná puberta (sexual-puberty) a slúži n
 Samice, ktoré sú v rozmedzí 4 - 6 dní pohlavného cyklus [1] sa môžu dostať do ruje (estrus). To môže byť ešte ovplyvnené pravdepodobnosťou (estrus-probabilty), ktorá sa znižuje pri skorom odstave (viac v kapitole //TODO - odkaz). 
 
 Ak sa samica nachádza v ruji a existuje nejaký samec, ktorý nemal pohlavný styk dlhšie ako tri dni [1], dochádza k odplodneniu samice (tzv. pripúštanie prirodzenou cestou). Pravdepodobnosť oplodnenia je 70% a viac [1], ale môže byť znížená ak samec nemal pohalvný styk viac ako 6 dní [1]. Po otehotnení vznikne link medzi agentom samca a samice (žltej farby). //TODO - obrazok
+===== Pôrod =====
+Dlžka samotného tehotenstva je 115 a +/- 5 dní [1]. Pohlavie novorodencov je náhodné. Veľkosť vrhu je približne 12 kusov [1]. Po narodení vzniká link medzi agentom matky a agentom mládaťa (ružovej farby), ktorý zaniká po odstave.
+===== Odstav =====
+Po pôrode je potrebné aby boli mládatá kojené. Dlžka od kedy je nastáva odstav mládata od matky (WEAN-TIME) je nastavovaný pred simuláciou, je však v rozmedzí od 3-5 týždňov. Pri skoršom odstave sa síce skracuje repodukčný cyklus, ale na dosiahnutie ruje po odstave je potrebná stimulácia. Pri neskoršom odstave sa síce predĺžuje reprodukčný cyklus, ale už nie je potrebná stimulácia pre dosiahnutie ruje [2]. Preto pri nastavení nižších dĺžok odstavu dochádza ku zníženiu pravdepodobnosti oplodnenia. Je ju však možné zvýšiť stimuláciou (v nastaveniach pred simuláciou).    
 
