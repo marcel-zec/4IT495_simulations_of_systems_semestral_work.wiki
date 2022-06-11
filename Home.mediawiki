@@ -43,9 +43,19 @@ Po pôrode je potrebné aby boli mládatá kojené. Dlžka od kedy je nastáva o
 ===== Peniaze =====
 Na začiatku simulácie začína s množstvom penazí 1 000€.
 
-Mesačne sa nakupuje jedlo pre prasata, podľa hmotnosti, množstva prasiat a množstva jedla na jedno prasa. Odhad hmotnosti a množstva je vykonaný za pomocou zdroja č. 1 na základe veku prasiat v simulácií.  
+Mesačne sa nakupuje jedlo pre prasata, podľa hmotnosti, množstva prasiat a množstva jedla na jedno prasa. Odhad hmotnosti a množstva je vykonaný za pomocou zdroja č. 1 na základe veku prasiat v simulácií. 
+* Odhadnuté ceny:
+** 20kg pre mládatá za 15€
+** 20kg pre tehotné prasnice za 18€
+** 20kg pre dospelé prasa za 17€
 
 Mesačne dochádza k predaju presiat, podľa aktuálneho množstva chovaných zvierat. Ich cena je určená na základe odhadovanej hmotnosti (opäť podľa veku a pomocou zdroja č.1) a odhadovanej cene za kilogram (krátky prieskum na webových portáloch).
+* Odhadnuté ceny:
+** 1.00€/kg za ~ 35kg prasa
+** 1.20€/kg za ~ 60kg prasa
+** 1.50€/kg za ~ 90kg-110kg prasa
+** 1.75€/kg za ~ 110kg-160kg prasa
+** 2.00€/kg za ~ 160kg-260kg prasa
 
 Ďalšie náklady vznikajú v okamihu, keď si na začiatku simulácie zvolíme regulačné/stimulačné nastavenia.
 
