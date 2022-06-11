@@ -27,5 +27,11 @@ Agenti sa pohybujú na základe cieľa, ktorý im je náhodne vygenerovaný a zv
 
 Mláďatá sa prvé dni svojho života pohybuje len vo vnútry maštale, a následne následujú svoju matku až kým nedosiahnú pohlavnú dospelosť.
 ===== Dospievanie =====
+Mláďatá sa stane dospelým keď dosiahne pohlavnú dospelosť (sexual-maturity), čo trvá +/- 201 dní [1]. Od tohoto okamihu začína samiciam plynúť pohlavný cyklus (estrus-cycle), ktorý trvá +/- 21 dní [1]. 
 
+V simulácií je ešte použítá pohlavná puberta (sexual-puberty) a slúži na grafické odlíšenie veľkosti prasiat.
+===== Oplodnenie =====
+Samice, ktoré sú v rozmedzí 4 - 6 dní pohlavného cyklus [1] sa môžu dostať do ruje (estrus). To môže byť ešte ovplyvnené pravdepodobnosťou (estrus-probabilty), ktorá sa znižuje pri skorom odstave (viac v kapitole //TODO - odkaz). 
+
+Ak sa samica nachádza v ruji a existuje nejaký samec, ktorý nemal pohlavný styk dlhšie ako tri dni [1], dochádza k odplodneniu samice (tzv. pripúštanie prirodzenou cestou). Pravdepodobnosť oplodnenia je 70% a viac [1], ale môže byť znížená ak samec nemal pohalvný styk viac ako 6 dní [1]. Po otehotnení vznikne link medzi agentom samca a samice (žltej farby). //TODO - obrazok
 
