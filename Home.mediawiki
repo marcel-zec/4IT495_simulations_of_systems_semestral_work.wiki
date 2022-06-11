@@ -1,0 +1,17 @@
+'''Název simulace:''' Stimulovanie a regulavanie chovu ošípaných
+
+'''Autor:''' Bc. Marcel Žec, zecm01
+
+'''Typ modelu:''' multiagentná
+
+'''Modelovací nástroj:''' NetLogo
+
+=Definice problému=
+Rentabilita chovu prasníc vo výraznej miere závisí od produktivity chovu, ktorú zas ovplyvňuje obrátkovosť (počet pôrodov u prasnice počas roka) a počet odchovaných prasiatok od prasnice v priebehu roka. Je zrejmé, že chovatelia v snahe dosiahnúť čo najväčšiu obrátkovosť, musia zabezpečiť, aby u prasníc prebiehal kontinuálny reprodukčný cyklus s optimálnou dĺžkou trvania, opakujúci sa až do vyradenia zvieraťa z chovu.
+
+U prasníc je preto potrebné aktívne monitorovať priebeh reprodukčného cyklu a v prípade jeho porúch ho aj operatívne stimulovať a regulovať. Stimuláciu a reguláciu reprodukčného cyklu u prasníc môžeme vykonávať zootechnickými metódami (transport, úprava kŕmnej dávky, stimulácia kancom, úprava zoohygienických podmienok ustajnenia, vytváranie optimálnych skupín zvierat).
+
+=Metoda=
+Vytvoriť simuláciu chovu ošípanych a zistiť, aké kombinácie rôznych typov stimulácií a regulovania reprodukčného cyklu chovaných ošípaných prináša najlepšie výsledky.
+
+=Model=
