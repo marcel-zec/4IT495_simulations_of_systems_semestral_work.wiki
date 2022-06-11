@@ -15,3 +15,17 @@ U prasníc je preto potrebné aktívne monitorovať priebeh reprodukčného cykl
 Vytvoriť simuláciu chovu ošípanych a zistiť, aké kombinácie rôznych typov stimulácií a regulovania reprodukčného cyklu chovaných ošípaných prináša najlepšie výsledky.
 
 =Model=
+Obrazovka modelu predstavuje farmu, na ktorej je maštaľ, napájadlo s vodou, žrádlo, bahnisko a tráva.
+//TODO - obrazok farmy 
+
+=== Agenti ===
+Model obsahuje jeden typ agenta, a tým sú ošípané (pigs). 
+===== Pohyb =====
+Základ ich pohybu po obrazovke vychádza zo simulácie "Evacuation". Následne je pohyb upravený o dalšiu logiku aby sa čo najviac predišlo "zaseknutiu" agentov a nedochádzalo k veľkému množstvu "udupaniu" agentov.
+
+Agenti sa pohybujú na základe cieľa, ktorý im je náhodne vygenerovaný a zvyčajne je cieľ umiestnený pri napájadle s vodou, žrádle, bahnisku alebo úplne náhodne.
+
+Mláďatá sa prvé dni svojho života pohybuje len vo vnútry maštale, a následne následujú svoju matku až kým nedosiahnú pohlavnú dospelosť.
+===== Dospievanie =====
+
+
