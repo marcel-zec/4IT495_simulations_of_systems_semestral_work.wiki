@@ -19,7 +19,9 @@ Obrazovka modelu predstavuje farmu, na ktorej je maštaľ, napájadlo s vodou, �
 //TODO - obrazok farmy 
 
 === Agenti ===
-Model obsahuje jeden typ agenta, a tým sú ošípané (pigs). 
+Model obsahuje jeden typ agenta, a tým sú ošípané (pigs).
+Farmár nie je v tejto simulácií agentom. Voľbu stimulačných a regulačných techník vykonávame pred každým spustením simulácie.
+  
 ===== Pohyb =====
 Základ ich pohybu po obrazovke vychádza zo simulácie "Evacuation". Následne je pohyb upravený o dalšiu logiku aby sa čo najviac predišlo "zaseknutiu" agentov a nedochádzalo k veľkému množstvu "udupaniu" agentov.
 
@@ -38,4 +40,11 @@ Ak sa samica nachádza v ruji a existuje nejaký samec, ktorý nemal pohlavný s
 Dlžka samotného tehotenstva je 115 a +/- 5 dní [1]. Pohlavie novorodencov je náhodné. Veľkosť vrhu je približne 12 kusov [1]. Po narodení vzniká link medzi agentom matky a agentom mládaťa (ružovej farby), ktorý zaniká po odstave.
 ===== Odstav =====
 Po pôrode je potrebné aby boli mládatá kojené. Dlžka od kedy je nastáva odstav mládata od matky (WEAN-TIME) je nastavovaný pred simuláciou, je však v rozmedzí od 3-5 týždňov. Pri skoršom odstave sa síce skracuje repodukčný cyklus, ale na dosiahnutie ruje po odstave je potrebná stimulácia. Pri neskoršom odstave sa síce predĺžuje reprodukčný cyklus, ale už nie je potrebná stimulácia pre dosiahnutie ruje [2]. Preto pri nastavení nižších dĺžok odstavu dochádza ku zníženiu pravdepodobnosti oplodnenia. Je ju však možné zvýšiť stimuláciou (v nastaveniach pred simuláciou).    
+===== Peniaze =====
+Na začiatku simulácie začína s množstvom penazí 1 000€.
 
+Mesačne sa nakupuje jedlo pre prasata, podľa hmotnosti, množstva prasiat a množstva jedla na jedno prasa. Odhad hmotnosti a množstva je vykonaný za pomocou zdroja č. 1 na základe veku prasiat v simulácií.  
+
+Mesačne dochádza k predaju presiat, podľa aktuálneho množstva chovaných zvierat. Ich cena je určená na základe odhadovanej hmotnosti (opäť podľa veku a pomocou zdroja č.1) a odhadovanej cene za kilogram (krátky prieskum na webových portáloch).
+
+Ďalšie náklady vznikajú v okamihu, keď si na začiatku simulácie zvolíme regulačné/stimulačné nastavenia.
