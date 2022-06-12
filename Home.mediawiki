@@ -118,11 +118,17 @@ Zároveň sa niektoré okrajové hodnoty, ktoré má zmysel porovnávať, nachá
 
 
 =Záver=
-Je náročne odhadnúť s akou presnosťou simulácie odpovedá realite. Zo zdrojov vyplýva, že celý repodukčného cyklus je ovlyvnený veľkým množstvom faktorov, čo je pri takýchto prírodných javoch pochopiteľné. Nie všetky parametre, ktoré do simulácie vstupujú bolo možné vyhľadať, prípadne nie vždy bolo možné správne interpretovať získané dáta.
+Výsledky nám priniesli 3 potenciálne najlepšie kombinácie stimulačných a regulačných techník využívaných v reprodukčnom cykle ošípaných.
+* Odstav 21 dní, bez stimulácie ruje, výmena kancov v internave 21 dní
+* '''Odstav 21 dní, so stimulácie ruje, výmena kancov v internave 21 dní'''
+* '''Odstav 28 dní, bez stimulácie ruje, výmena kancov v internave 14 dní'''
 
-Simulácia ale obsahuje chov ošípaných ale aj celý reprodukčný cyklus a umožňuje vykonávať rôzne stimulačne a regulačné metódy reprodukčného cyklu ošípaných, tak ako to bolo zadané v ciely simulácie.  
+O efektívnosti prvej kombinácie značne pochybujeme. Krátka doba odstavu mládata od matky má negatívny vplýv na ďalšiu plodnosť matky [2] a bez následnej stimulácie nie je možné dosiahnúř kvalitnú ruju [1]. Tieto negatívne efekty ale nie sú v zdrojoch vyčíselné a bolo by potrebné dohľadať nejaké štúdije. V simulácií je teda pravdepodobne zle odhadnutý negatívny dopad krátkeho odstavu bez následnej stimulácie ruje. Bez väčšieho vzdelania v danej oblasti sa ale nedá vyvodiť jednoznačný záver.
 
-'''TODO - záver výsledkov'''
+Najlepšiu kombináciu je možné vybrať zo zvyšncýh dvoch, je ale potrebné reálne vyčísliť náklady na stimuláciu ruje a náklady na výmenu kancov. Napriek tomu my považujeme za najlepšiu kombínáciu 3., pretože 2. kombinácia používa minimálnu doporučenú dobu odstavu (3 týždne [2]), čo by sa reálne takisto mohlo mierne prejaviť znížením plodnosti. 
+
+Napriek tomu, že je náročne odhadnúť s akou presnosťou simulácie odpovedá realite, tak zo zdrojov vyplýva, že celý repodukčného cyklus je ovlyvnený veľkým množstvom faktorov, čo je pri takýchto prírodných javoch pochopiteľné. Nie všetky parametre, ktoré do simulácie vstupujú bolo možné vyhľadať, prípadne nie vždy bolo možné správne interpretovať získané dáta. Simulácia ale obsahuje chov ošípaných a aj celý reprodukčný cyklus a umožňuje vykonávať rôzne stimulačne a regulačné metódy reprodukčného cyklu ošípaných, tak ako to bolo zadané v ciely simulácie.  
+
 === Zdroje ===
 [1] RESTENSKÝ A KOL., V. NÁRODNÉ POĽNOHOSPODÁRSKE A POTRAVINÁRSKE CENTRUM - VÝSKUMNÝ ÚSTAV ŽIVOČÍŠNEJ VÝROBY NITRA. Chov hospodárskych zvierat [online]. Nitra, 2015, s. 155-228 [cit. 2022-06-07]. ISBN 978-80-89417-41-1. Dostupné z: http://www.vuzv.sk/pdf/chov_hz.pdf
 
